@@ -1,0 +1,1853 @@
+------------------------------
+API_KEY_MISSING
+------------------------------
+[3/21/2026, 12:08:27 PM]
+Request ID : ::1_1774075107278
+Method : GET
+Path : /login
+Status Code: 401   
+Code: API_KEY_MISSING
+Message: API key is required
+Error Stack: Error: API key is required
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:15:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:117:3)
+    at handle (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:295:15
+    at processParams (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:582:12)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:291:5)
+    at Function.handle (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:186:3)
+------------------------------
+
+------------------------------
+INTERNAL_SERVER_ERROR
+------------------------------
+[3/21/2026, 12:08:30 PM]
+Request ID : ::1_1774075110963
+Method : GET
+Path : /err-test
+Status Code: 500   
+Code: INTERNAL_SERVER_ERROR
+Message: Unexpected token 'I', "INVALID JSON" is not valid JSON
+Error Stack: SyntaxError: Unexpected token 'I', "INVALID JSON" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:33:10
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\asyncHandler.ts:4:21
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:58:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 12:59:14 PM]
+Request ID : ::1_1774078154174
+Method : GET
+Path : /login
+Status Code: 401   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 43200 hours
+Error Stack: Error: API key usage for today limit reached try again after 43200 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:32:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 12:59:56 PM]
+Request ID : ::1_1774078196760
+Method : GET
+Path : /login
+Status Code: 401   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 12 hours
+Error Stack: Error: API key usage for today limit reached try again after 12 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:32:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 1:00:18 PM]
+Request ID : ::1_1774078218180
+Method : GET
+Path : /login
+Status Code: 401   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 12 hours
+Error Stack: Error: API key usage for today limit reached try again after 12 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:33:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 1:02:29 PM]
+Request ID : ::1_1774078349092
+Method : GET
+Path : /login
+Status Code: 401   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 12 hours
+Error Stack: Error: API key usage for today limit reached try again after 12 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:36:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 1:02:45 PM]
+Request ID : ::1_1774078365231
+Method : GET
+Path : /login
+Status Code: 401   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 12 hours
+Error Stack: Error: API key usage for today limit reached try again after 12 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:36:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+USAGE_LIMIT_REACHED
+------------------------------
+[3/21/2026, 1:04:56 PM]
+Request ID : ::1_1774078496004
+Method : GET
+Path : /login
+Status Code: 429   
+Code: USAGE_LIMIT_REACHED
+Message: API key usage for today limit reached try again after 12 hours
+Error Stack: Error: API key usage for today limit reached try again after 12 hours
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:34:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/21/2026, 4:18:29 PM]
+Request ID : ::1_1774090109976
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:35:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/21/2026, 4:18:32 PM]
+Request ID : ::1_1774090112314
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:35:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/21/2026, 4:18:33 PM]
+Request ID : ::1_1774090113315
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:35:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/21/2026, 4:18:34 PM]
+Request ID : ::1_1774090114076
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:35:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/21/2026, 4:18:34 PM]
+Request ID : ::1_1774090114775
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:35:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/21/2026, 4:18:35 PM]
+Request ID : ::1_1774090115480
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:30:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/21/2026, 4:18:36 PM]
+Request ID : ::1_1774090116176
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/21/2026, 4:18:36 PM]
+Request ID : ::1_1774090116846
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/21/2026, 4:18:37 PM]
+Request ID : ::1_1774090117651
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/21/2026, 4:18:57 PM]
+Request ID : ::1_1774090137829
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+API_KEY_MISSING
+------------------------------
+[3/22/2026, 8:32:18 PM]
+Request ID : ::1_1774191738155
+Method : GET
+Path : /LOGIN
+Status Code: 401   
+Code: API_KEY_MISSING
+Message: API key is required
+Error Stack: Error: API key is required
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:18:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:15:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/22/2026, 8:55:34 PM]
+Request ID : ::1_1774193134630
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:33:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/22/2026, 8:55:40 PM]
+Request ID : ::1_1774193140352
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:33:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/22/2026, 8:56:03 PM]
+Request ID : ::1_1774193163019
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:33:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/22/2026, 8:56:38 PM]
+Request ID : ::1_1774193198614
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:33:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/22/2026, 8:57:03 PM]
+Request ID : ::1_1774193223087
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:34:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/22/2026, 8:57:23 PM]
+Request ID : ::1_1774193243230
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/22/2026, 8:57:55 PM]
+Request ID : ::1_1774193275081
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+IP_BLOCKED
+------------------------------
+[3/22/2026, 8:58:45 PM]
+Request ID : ::1_1774193325698
+Method : GET
+Path : /login
+Status Code: 429   
+Code: IP_BLOCKED
+Message: Due to many request this IP is blocked
+Error Stack: Error: Due to many request this IP is blocked
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:12:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/22/2026, 8:59:14 PM]
+Request ID : ::1_1774193354901
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid API Key Provided
+Error Stack: Error: Invalid API Key Provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:22:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at IpBlockCheck (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\ipBlockCheck.ts:15:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INTERNAL_SERVER_ERROR
+------------------------------
+[3/22/2026, 9:55:03 PM]
+Request ID : ::1_1774196703476
+Method : GET
+Path : /latest-episode
+Status Code: 500   
+Code: INTERNAL_SERVER_ERROR
+Message: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+Error Stack: TypeError: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:6:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:117:3)
+    at handle (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:295:15
+    at processParams (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:582:12)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:291:5)
+    at cors (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\cors\lib\index.js:188:7)
+------------------------------
+
+------------------------------
+INTERNAL_SERVER_ERROR
+------------------------------
+[3/22/2026, 9:55:44 PM]
+Request ID : ::1_1774196744008
+Method : GET
+Path : /latest-episode
+Status Code: 500   
+Code: INTERNAL_SERVER_ERROR
+Message: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+Error Stack: TypeError: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:6:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:117:3)
+    at handle (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:295:15
+    at processParams (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:582:12)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\index.js:291:5)
+    at cors (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\cors\lib\index.js:188:7)
+------------------------------
+
+------------------------------
+REQUIRES_PRO_PLAN
+------------------------------
+[3/22/2026, 9:56:08 PM]
+Request ID : ::1_1774196768022
+Method : GET
+Path : /latest-episode
+Status Code: 401   
+Code: REQUIRES_PRO_PLAN
+Message: Require PRO plan, please upgrade
+Error Stack: Error: Require PRO plan, please upgrade
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:9:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:46:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO_PLAN
+------------------------------
+[3/22/2026, 9:56:45 PM]
+Request ID : ::1_1774196805922
+Method : GET
+Path : /latest-episode
+Status Code: 401   
+Code: REQUIRES_PRO_PLAN
+Message: Require PRO plan, please upgrade
+Error Stack: Error: Require PRO plan, please upgrade
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:9:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:46:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/23/2026, 11:11:43 PM]
+Request ID : ::1_1774287703666
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/23/2026, 11:11:56 PM]
+Request ID : ::1_1774287716763
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/23/2026, 11:12:01 PM]
+Request ID : ::1_1774287721709
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/23/2026, 11:12:24 PM]
+Request ID : ::1_1774287744062
+Method : GET
+Path : /analytics?api_key=null
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:29:38 PM]
+Request ID : ::1_1774371577922
+Method : GET
+Path : /analytics?api_key=u
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:30:07 PM]
+Request ID : ::1_1774371607797
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:31:01 PM]
+Request ID : ::1_1774371661069
+Method : GET
+Path : /analytics?api_key=d
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:31:18 PM]
+Request ID : ::1_1774371678003
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:32:13 PM]
+Request ID : ::1_1774371733299
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:33:25 PM]
+Request ID : ::1_1774371805383
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:33:31 PM]
+Request ID : ::1_1774371811913
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:33:53 PM]
+Request ID : ::1_1774371833249
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:34:38 PM]
+Request ID : ::1_1774371878611
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:35:00 PM]
+Request ID : ::1_1774371900985
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:35:30 PM]
+Request ID : ::1_1774371930514
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:35:59 PM]
+Request ID : ::1_1774371959022
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:36:25 PM]
+Request ID : ::1_1774371985456
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:36:35 PM]
+Request ID : ::1_1774371995043
+Method : GET
+Path : /analytics?api_key=user1c
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:36:51 PM]
+Request ID : ::1_1774372011693
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:05 PM]
+Request ID : ::1_1774372025579
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:08 PM]
+Request ID : ::1_1774372028791
+Method : GET
+Path : /analytics?api_key=user1t
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:36 PM]
+Request ID : ::1_1774372056788
+Method : GET
+Path : /analytics?api_key=user1t
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:48 PM]
+Request ID : ::1_1774372068767
+Method : GET
+Path : /analytics?api_key=user1t
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:52 PM]
+Request ID : ::1_1774372072254
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:53 PM]
+Request ID : ::1_1774372073933
+Method : GET
+Path : /analytics?api_key=sa
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:54 PM]
+Request ID : ::1_1774372074019
+Method : GET
+Path : /analytics?api_key=sas
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:54 PM]
+Request ID : ::1_1774372074089
+Method : GET
+Path : /analytics?api_key=sasd
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:54 PM]
+Request ID : ::1_1774372074224
+Method : GET
+Path : /analytics?api_key=sasda
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:54 PM]
+Request ID : ::1_1774372074297
+Method : GET
+Path : /analytics?api_key=sasdas
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:54 PM]
+Request ID : ::1_1774372074394
+Method : GET
+Path : /analytics?api_key=sasdasd
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:56 PM]
+Request ID : ::1_1774372076114
+Method : GET
+Path : /analytics?api_key=u
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:56 PM]
+Request ID : ::1_1774372076160
+Method : GET
+Path : /analytics?api_key=us
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:56 PM]
+Request ID : ::1_1774372076227
+Method : GET
+Path : /analytics?api_key=use
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:56 PM]
+Request ID : ::1_1774372076354
+Method : GET
+Path : /analytics?api_key=user
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:56 PM]
+Request ID : ::1_1774372076555
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:58 PM]
+Request ID : ::1_1774372078936
+Method : GET
+Path : /analytics?api_key=g
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:59 PM]
+Request ID : ::1_1774372079644
+Method : GET
+Path : /analytics?api_key=G
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:59 PM]
+Request ID : ::1_1774372079771
+Method : GET
+Path : /analytics?api_key=GO
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:37:59 PM]
+Request ID : ::1_1774372079900
+Method : GET
+Path : /analytics?api_key=GOv
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:00 PM]
+Request ID : ::1_1774372080006
+Method : GET
+Path : /analytics?api_key=GOvo
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:00 PM]
+Request ID : ::1_1774372080051
+Method : GET
+Path : /analytics?api_key=GOvon
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:01 PM]
+Request ID : ::1_1774372081429
+Method : GET
+Path : /analytics?api_key=Go
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:01 PM]
+Request ID : ::1_1774372081505
+Method : GET
+Path : /analytics?api_key=Gov
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:01 PM]
+Request ID : ::1_1774372081604
+Method : GET
+Path : /analytics?api_key=Govi
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:01 PM]
+Request ID : ::1_1774372081690
+Method : GET
+Path : /analytics?api_key=Govin
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:01 PM]
+Request ID : ::1_1774372081726
+Method : GET
+Path : /analytics?api_key=Govind
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:04 PM]
+Request ID : ::1_1774372084257
+Method : GET
+Path : /analytics?api_key=Govind1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:04 PM]
+Request ID : ::1_1774372084331
+Method : GET
+Path : /analytics?api_key=Govind12
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:04 PM]
+Request ID : ::1_1774372084453
+Method : GET
+Path : /analytics?api_key=Govind123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:06 PM]
+Request ID : ::1_1774372086555
+Method : GET
+Path : /analytics?api_key=ovind123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:06 PM]
+Request ID : ::1_1774372086640
+Method : GET
+Path : /analytics?api_key=govind123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:11 PM]
+Request ID : ::1_1774372091993
+Method : GET
+Path : /analytics?api_key=go
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:12 PM]
+Request ID : ::1_1774372092148
+Method : GET
+Path : /analytics?api_key=gov
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:12 PM]
+Request ID : ::1_1774372092179
+Method : GET
+Path : /analytics?api_key=govi
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:12 PM]
+Request ID : ::1_1774372092275
+Method : GET
+Path : /analytics?api_key=govin
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:12 PM]
+Request ID : ::1_1774372092339
+Method : GET
+Path : /analytics?api_key=govind
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:12 PM]
+Request ID : ::1_1774372092649
+Method : GET
+Path : /analytics?api_key=govind_
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:13 PM]
+Request ID : ::1_1774372093023
+Method : GET
+Path : /analytics?api_key=govind_1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:13 PM]
+Request ID : ::1_1774372093154
+Method : GET
+Path : /analytics?api_key=govind_12
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:13 PM]
+Request ID : ::1_1774372093259
+Method : GET
+Path : /analytics?api_key=govind_123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:38:14 PM]
+Request ID : ::1_1774372094854
+Method : GET
+Path : /analytics?api_key=govind_123\
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:42:16 PM]
+Request ID : ::1_1774372336456
+Method : GET
+Path : /analytics?api_key=govind_123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:42:18 PM]
+Request ID : ::1_1774372338209
+Method : GET
+Path : /analytics?api_key=govind_12
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 10:57:45 PM]
+Request ID : ::1_1774373265779
+Method : GET
+Path : /analytics?api_key=user1t
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:61:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:48:50 PM]
+Request ID : ::ffff:127.0.0.1_1774376330157
+Method : GET
+Path : /analytics?api_key=user
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:48:51 PM]
+Request ID : ::ffff:127.0.0.1_1774376331740
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:52:35 PM]
+Request ID : ::1_1774376555268
+Method : GET
+Path : /analytics?api_key=sd
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:52:52 PM]
+Request ID : ::1_1774376572456
+Method : GET
+Path : /analytics?api_key=s
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:53:03 PM]
+Request ID : ::1_1774376583686
+Method : GET
+Path : /analytics?api_key=govind
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:53:05 PM]
+Request ID : ::1_1774376585551
+Method : GET
+Path : /analytics?api_key=govind_123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:249:10)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/24/2026, 11:53:06 PM]
+Request ID : ::1_1774376586558
+Method : GET
+Path : /analytics?api_key=govind_1233
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+

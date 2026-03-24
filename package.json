@@ -1,0 +1,36 @@
+{
+  "name": "api-schield",
+  "version": "1.0.0",
+  "description": "this project for learning api protection and security",
+  "main": "server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prod": "nodemon server.ts",
+    "dev": "CROSS-ENV node_env=development nodemon server.ts",
+    "test": "CROSS-ENV node_env=testing nodemon server.ts"
+  },
+  "keywords": [],
+  "author": "gkshirsagar@medtigo.com",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "http-status-codes": "^2.3.0",
+    "pg": "^8.20.0",
+    "redis": "^5.11.0",
+    "redis-server": "^1.2.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
