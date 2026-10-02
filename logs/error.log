@@ -1851,3 +1851,1082 @@ Error Stack: Error: Cannot set headers after they are sent to the client
     at processTicksAndRejections (node:internal/process/task_queues:105:5)
 ------------------------------
 
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/30/2026, 7:37:22 PM]
+Request ID : ::1_1774879642844
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:16:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 7:37:45 PM]
+Request ID : ::1_1774879665112
+Method : GET
+Path : /analytics?api_key=govind_123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:64:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/30/2026, 7:37:52 PM]
+Request ID : ::1_1774879672652
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:16:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/30/2026, 7:38:21 PM]
+Request ID : ::1_1774879701783
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:18:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/30/2026, 7:38:46 PM]
+Request ID : ::1_1774879726087
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:18:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/30/2026, 7:39:04 PM]
+Request ID : ::1_1774879744262
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:18:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/30/2026, 7:39:28 PM]
+Request ID : ::1_1774879768856
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:34:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/30/2026, 7:39:29 PM]
+Request ID : ::1_1774879769836
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:34:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 7:42:10 PM]
+Request ID : ::1_1774879930186
+Method : GET
+Path : /analytics?api_key=54.135622058283396
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:64:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 7:42:14 PM]
+Request ID : ::1_1774879934647
+Method : GET
+Path : /analytics?api_key=54.135622058283396
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:64:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 7:42:15 PM]
+Request ID : ::1_1774879935972
+Method : GET
+Path : /analytics?api_key=54.135622058283396
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:64:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 7:46:15 PM]
+Request ID : ::1_1774880175007
+Method : GET
+Path : /analytics?api_key=1FTZGOMC5O98
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:64:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/30/2026, 8:09:01 PM]
+Request ID : ::1_1774881541990
+Method : GET
+Path : /analytics?api_key=3WBRNXIYSFZP
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO_PLAN
+------------------------------
+[3/30/2026, 8:10:18 PM]
+Request ID : ::1_1774881618511
+Method : GET
+Path : /latest-episode
+Status Code: 401   
+Code: REQUIRES_PRO_PLAN
+Message: Require PRO plan, please upgrade
+Error Stack: Error: Require PRO plan, please upgrade
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:9:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:49:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 7:47:15 PM]
+Request ID : ::1_1774966635527
+Method : GET
+Path : /latest-episode
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/31/2026, 9:07:51 PM]
+Request ID : ::1_1774971471027
+Method : GET
+Path : /analytics?api_key=3WBRNXIYSFZP
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[3/31/2026, 9:09:28 PM]
+Request ID : ::1_1774971568988
+Method : GET
+Path : /analytics?api_key=govind_123
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO_PLAN
+------------------------------
+[3/31/2026, 9:09:51 PM]
+Request ID : ::1_1774971591644
+Method : GET
+Path : /latest-episode
+Status Code: 401   
+Code: REQUIRES_PRO_PLAN
+Message: Require PRO plan, please upgrade
+Error Stack: Error: Require PRO plan, please upgrade
+    at requirePro (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\planValidator.ts:9:15)
+    at Layer.handleRequest (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:49:5)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:16 PM]
+Request ID : ::1_1774971616247
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:17 PM]
+Request ID : ::1_1774971617166
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:21 PM]
+Request ID : ::1_1774971621698
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:22 PM]
+Request ID : ::1_1774971622689
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:36 PM]
+Request ID : ::1_1774971636153
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:47 PM]
+Request ID : ::1_1774971647743
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:10:49 PM]
+Request ID : ::1_1774971649117
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:11:35 PM]
+Request ID : ::1_1774971695571
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:11:55 PM]
+Request ID : ::1_1774971715202
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:12:04 PM]
+Request ID : ::1_1774971724232
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:49:19 PM]
+Request ID : ::1_1774973959173
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:49:20 PM]
+Request ID : ::1_1774973960666
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 9:54:23 PM]
+Request ID : ::1_1774974263583
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 9:54:24 PM]
+Request ID : ::1_1774974264549
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:55:22 PM]
+Request ID : ::1_1774974322313
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:37:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 9:56:26 PM]
+Request ID : ::1_1774974386825
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 9:58:24 PM]
+Request ID : ::1_1774974504519
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 9:58:46 PM]
+Request ID : ::1_1774974526926
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:38:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 10:00:40 PM]
+Request ID : ::1_1774974640005
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 10:03:20 PM]
+Request ID : ::1_1774974800907
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 10:22:04 PM]
+Request ID : ::1_1774975924734
+Method : GET
+Path : /login?wait=quick
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:41:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 10:22:24 PM]
+Request ID : ::1_1774975944409
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:41:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INVALID_API_KEY
+------------------------------
+[3/31/2026, 10:22:35 PM]
+Request ID : ::1_1774975955360
+Method : GET
+Path : /login
+Status Code: 401   
+Code: INVALID_API_KEY
+Message: Invalid api key provided
+Error Stack: Error: Invalid api key provided
+    at apiKeyValidate (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\apiKeysValidator.ts:17:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[3/31/2026, 10:24:44 PM]
+Request ID : ::1_1774976084121
+Method : GET
+Path : /login
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\SYSTEM DESIGN LEARNING\API Shield\backend\middlewares\rateLimiter.ts:41:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[4/5/2026, 7:30:06 PM]
+Request ID : ::1_1775397606446
+Method : GET
+Path : /analytics?api_key=BASIC3WBRNXIYSFZP
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[4/5/2026, 7:30:07 PM]
+Request ID : ::1_1775397607667
+Method : GET
+Path : /analytics?api_key=BASIC3WBRNXIYSFZ
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[4/5/2026, 7:30:09 PM]
+Request ID : ::1_1775397609220
+Method : GET
+Path : /analytics?api_key=BASIC3WBRNXIYS
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[4/5/2026, 7:30:11 PM]
+Request ID : ::1_1775397611281
+Method : GET
+Path : /analytics?api_key=user1
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[4/5/2026, 7:30:12 PM]
+Request ID : ::1_1775397612374
+Method : GET
+Path : /analytics?api_key=user
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\SYSTEM DESIGN LEARNING\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\SYSTEM DESIGN LEARNING\API Shield\backend\server.ts:66:21
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+------------------------------
+
+------------------------------
+INTERNAL_SERVER_ERROR
+------------------------------
+[10/2/2026, 11:08:43 PM]
+Request ID : ::1_1790962723938
+Method : GET
+Path : /older-episode?X-API-KEY=ZIMNNVR0V9X6
+Status Code: 500   
+Code: INTERNAL_SERVER_ERROR
+Message: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+Error Stack: TypeError: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:15:11)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:117:3)
+    at handle (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:295:15
+    at processParams (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:582:12)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:291:5)
+    at cors (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\cors\lib\index.js:188:7)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[10/2/2026, 11:29:45 PM]
+Request ID : ::1_1790963985375
+Method : GET
+Path : /analytics?api_key=sdas
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\1. VVIMP - Complete Prepration\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+INTERNAL_SERVER_ERROR
+------------------------------
+[10/2/2026, 11:34:21 PM]
+Request ID : ::1_1790964261055
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 500   
+Code: INTERNAL_SERVER_ERROR
+Message: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+Error Stack: TypeError: Cannot destructure property 'plan' of 'req.config' as it is undefined.
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:15:11)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:117:3)
+    at handle (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:295:15
+    at processParams (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:582:12)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\index.js:291:5)
+    at cors (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\cors\lib\index.js:188:7)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:36:42 PM]
+Request ID : ::1_1790964402898
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:36:58 PM]
+Request ID : ::1_1790964418444
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:38:33 PM]
+Request ID : ::1_1790964513273
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:39:19 PM]
+Request ID : ::1_1790964559078
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:40:26 PM]
+Request ID : ::1_1790964626955
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+TO_MANY_REQUESTS
+------------------------------
+[10/2/2026, 11:40:27 PM]
+Request ID : ::1_1790964627784
+Method : GET
+Path : /older-episode?X-API-KEY=Z8GQ4AQZ5HFY
+Status Code: 429   
+Code: TO_MANY_REQUESTS
+Message: Request limit reached, please try after some time
+Error Stack: Error: Request limit reached, please try after some time
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:40:15)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:42:25 PM]
+Request ID : ::1_1790964745897
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:43:31 PM]
+Request ID : ::1_1790964811054
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:18:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:44:42 PM]
+Request ID : ::1_1790964882677
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:19:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:45:21 PM]
+Request ID : ::1_1790964921284
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:21:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:47:18 PM]
+Request ID : ::1_1790965038555
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:20:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+REQUIRES_PRO/STD_PLAN
+------------------------------
+[10/2/2026, 11:51:23 PM]
+Request ID : ::1_1790965283057
+Method : GET
+Path : /older-episode?X-API-KEY=5KFZRBVONEFN
+Status Code: 401   
+Code: REQUIRES_PRO/STD_PLAN
+Message: Require PRO/Standard plan, please upgrade
+Error Stack: Error: Require PRO/Standard plan, please upgrade
+    at requireStandard (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\planValidator.ts:20:15)
+    at Layer.handleRequest (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\layer.js:152:17)
+    at next (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\router\lib\route.js:157:13)
+    at rateLimiter (F:\1. VVIMP - Complete Prepration\API Shield\backend\middlewares\rateLimiter.ts:45:5)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[10/2/2026, 11:57:29 PM]
+Request ID : ::1_1790965649376
+Method : GET
+Path : /analytics?api_key=GQ4AQZ5HFY
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\1. VVIMP - Complete Prepration\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+
+------------------------------
+ERR_HTTP_HEADERS_SENT
+------------------------------
+[10/2/2026, 11:57:31 PM]
+Request ID : ::1_1790965651788
+Method : GET
+Path : /analytics?api_key=govidn
+Status Code: 500   
+Code: ERR_HTTP_HEADERS_SENT
+Message: Cannot set headers after they are sent to the client
+Error Stack: Error: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:686:10)
+    at ServerResponse.send (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:163:12)
+    at ServerResponse.json (F:\1. VVIMP - Complete Prepration\API Shield\backend\node_modules\express\lib\response.js:252:15)
+    at F:\1. VVIMP - Complete Prepration\API Shield\backend\server.ts:65:21
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+------------------------------
+

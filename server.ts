@@ -10,11 +10,11 @@ import asyncHandler from './middlewares/asyncHandler';
 import apiKeyValidate from './middlewares/apiKeysValidator';
 import IpBlockCheck from './middlewares/ipBlockCheck';
 import requirePro, { requireStandard } from './middlewares/planValidator';
+import ApiRouter from './routes/apiKeyManage';
+import ApiUsageRouter from './routes/apiUsage';
 
 const app = express();
 let PORT = process.env.PORT || 5000;
-
-
 
 (async () => {
     await redisClient.connect();
@@ -38,7 +38,7 @@ app.get('/latest-episode', IpBlockCheck, apiKeyValidate, rateLimiter, requirePro
     res.status(200).json({ messgae: "Demon Slayer episode 100" })
 })
 
-app.get('/older-episode', requireStandard, IpBlockCheck, apiKeyValidate, rateLimiter, (req: Request, res: Response) => {
+app.get('/older-episode', IpBlockCheck, apiKeyValidate, rateLimiter, requireStandard, (req: Request, res: Response) => {
     res.status(200).json({ messgae: "Demon Slayer episode 100" })
 })
 
@@ -59,10 +59,10 @@ app.get('/analytics', asyncHandler(async (req: Request, res: Response) => {
     else
         usage = await redisClient.hGetAll("global_usage");
     const total = Object.values(usage).reduce(
-        (acc:any, curr) => acc + Number(curr),
+        (acc: any, curr) => acc + Number(curr),
         0
     );
-    res.status(200).json({ messgae: "Global API Usage", data: {["total usage"]:total} })
+    res.status(200).json({ messgae: "Global API Usage", data: { ["total usage"]: total } })
 }))
 
 app.get('/top-users', asyncHandler(async (req: Request, res: Response) => {
@@ -87,6 +87,8 @@ app.get('/test', (req: Request, res: Response) => {
     res.send("test working");
 });
 
+app.use('/api/api-key', ApiRouter)
+app.use('/api/api-usage', ApiUsageRouter)
 app.use(errorHandler);
 
 app.listen(PORT, () => {

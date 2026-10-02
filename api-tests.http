@@ -1,0 +1,84 @@
+@baseUrl = http://localhost:5000
+@apiKey = {{createApiKey.response.body.$.apiKey}}
+@planUpgradeSecret = YOUR_PLAN_UPGRADE_SECRET
+
+### 1. Health check
+GET {{baseUrl}}/health
+
+### 2. Create an API key (run this first; no request body is required)
+# wait options: quick=10s, medium=100s, longer=30m, omitted=1h
+# Every generated key has a request limit of 2 and expires after 24h.
+# @name createApiKey
+POST {{baseUrl}}/api/api-key/create?wait=quick
+
+### 3. Login (requires a valid API key)
+GET {{baseUrl}}/login
+X-API-KEY: {{apiKey}}
+
+### 4. Latest episode (requires a Pro key; a new key is Free)
+GET {{baseUrl}}/latest-episode
+X-API-KEY: {{apiKey}}
+
+### 5. Older episode (requires Standard or Pro)
+GET {{baseUrl}}/older-episode
+X-API-KEY: {{apiKey}}
+
+### 6. Rate-limit/error test
+# Current route has no API-key validation middleware, so it currently returns
+# "API key missing" from rateLimiter before reaching the intentional JSON error.
+GET {{baseUrl}}/err-test
+X-API-KEY: {{apiKey}}
+
+### 7. Global analytics for all keys
+GET {{baseUrl}}/analytics
+
+### 8. Global analytics for one key
+GET {{baseUrl}}/analytics?api_key={{apiKey}}
+
+### 9. Top users
+GET {{baseUrl}}/top-users
+
+### 10. User plans and usage
+GET {{baseUrl}}/user-plans
+
+### 11. Basic test route
+GET {{baseUrl}}/test
+
+### 12. List API key usage
+# This currently returns global usage data, not the raw API keys.
+GET {{baseUrl}}/api/api-key
+
+### 13. Upgrade or change an API key plan
+# Set PLAN_UPGRADE_SECRET to the same value in backend/.env, then restart the backend.
+# Replace the placeholder above with that value; do not commit a real secret.
+PATCH {{baseUrl}}/api/api-key/plan
+Content-Type: application/json
+x-plan-upgrade-secret: {{planUpgradeSecret}}
+
+{
+	"apiKey": "{{apiKey}}",
+	"plan": "pro"
+}
+
+### 14. Verify the upgraded key can access Pro route
+GET {{baseUrl}}/latest-episode
+X-API-KEY: {{apiKey}}
+
+### 15. Route usage
+GET {{baseUrl}}/api/api-usage
+
+### 16. Route usage summary
+GET {{baseUrl}}/api/api-usage/summary
+
+### 17. Remove an API key
+# Current route syntax is /remove:api_key, so the key follows "remove" directly.
+# Known implementation issue: the handler deletes the raw key, not api_key:<key>,
+# and does not await the deletion; it may return success without removing the key.
+GET {{baseUrl}}/api/api-key/remove{{apiKey}}
+
+### Optional: missing/invalid API key checks
+GET {{baseUrl}}/login
+
+### Optional: invalid API key
+GET {{baseUrl}}/login
+X-API-KEY: invalid-api-key

@@ -11,7 +11,7 @@ const IpBlockCheck = async (req, res, next) => {
     const blockKey = `ip_block_${ip}`;
     const isBlocked = await redis_1.default.get(blockKey);
     if (isBlocked) {
-        throw new errorHandler_1.AppError(http_status_codes_1.StatusCodes.TOO_MANY_REQUESTS, 'IP_BLOCKED', 'Due to many request this IP is blocked');
+        throw new errorHandler_1.AppError(http_status_codes_1.StatusCodes.TOO_MANY_REQUESTS, "IP_BLOCKED", "Due to many request this IP is blocked");
     }
     next();
 };

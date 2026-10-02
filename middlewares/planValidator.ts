@@ -14,6 +14,8 @@ export const requirePro = (req: Request, res: Response, next: NextFunction) => {
 export const requireStandard = (req: Request, res: Response, next: NextFunction) => {
     let { plan } = (req as any).config;
 
+    console.log("++++plan", plan);
+
     if (plan == 'free')
         throw new AppError(StatusCodes.UNAUTHORIZED, "REQUIRES_PRO/STD_PLAN", "Require PRO/Standard plan, please upgrade")
     next();
